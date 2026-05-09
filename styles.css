@@ -1,0 +1,19 @@
+body {
+    margin: 20px;
+}
+
+.pfp-img {
+    width: 150px;
+}
+
+.container {
+    background-color: #8ecae6;
+    border-bottom: 7px solid #ffb703;
+    width: 400px;
+    display: flex;
+    justify-content: space-around;
+    margin: 200px auto;
+    padding: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
